@@ -93,6 +93,7 @@ Streamlined tools focused on calendars, visual feeds, and fast publishing.
 | **Typefully** | X / LinkedIn Writers | [typefully.com](https://typefully.com) | Distraction-free editor and thread builder. |
 | **Canva** | Designers | [canva.com](https://www.canva.com) | Schedule straight from your designs. |
 | **Meta Business Suite** | Facebook & Instagram | [business.facebook.com](https://business.facebook.com) | Free native scheduling for Meta platforms. |
+| **Sofia** | Small Business Teams | [sofia-post.com](https://www.sofia-post.com/en) | Plan posts with saved photos and compare engagement across social profiles. |
 
 ## 🤖 AI-Powered, Automation & Evergreen
 
